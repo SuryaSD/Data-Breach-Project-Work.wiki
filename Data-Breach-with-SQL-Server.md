@@ -131,7 +131,7 @@ Please refer the link for better understanding: https://github.com/SuryaSD/Data-
 
 ![](https://github.com/SuryaSD/Data-Breach-Project-Work/blob/main/punc_removing.PNG)
 
-### Step2: Data Formatting
+### Step 2: Data Formatting
 
 Formatting rules for individual:
 
@@ -335,7 +335,7 @@ Proper case code:
 
 ![](https://github.com/SuryaSD/Data-Breach-Project-Work/blob/main/company_name_formatting.PNG)
 
-### Step3: Problem Identification
+### Step 3: Problem Identification
 
 **Step 3.1: Pivot Check**
 
